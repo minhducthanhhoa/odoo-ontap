@@ -1,0 +1,8 @@
+<odoo>
+    <record id="seq_hotel_booking" model="ir.sequence">
+        <field name="name">Hotel Booking</field>
+        <field name="code">hotel.booking</field>
+        <field name="prefix">BK</field>
+        <field name="padding">5</field>
+    </record>
+</odoo>
